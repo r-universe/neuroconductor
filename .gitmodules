@@ -1,4 +1,283 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/neuroconductor/neuroconductor.r-universe.dev
 	branch = HEAD
+[submodule "ANTsRCore"]
+	path = ANTsRCore
+	url = https://github.com/neuroconductor/ANTsRCore
+[submodule "DensParcorr"]
+	path = DensParcorr
+	url = https://github.com/neuroconductor/DensParcorr
+[submodule "EEGSpectralAnalysis"]
+	path = EEGSpectralAnalysis
+	url = https://github.com/neuroconductor/EEGSpectralAnalysis
+[submodule "EveTemplate"]
+	path = EveTemplate
+	url = https://github.com/neuroconductor/EveTemplate
+[submodule "I2C2"]
+	path = I2C2
+	url = https://github.com/neuroconductor/I2C2
+[submodule "ITKR"]
+	path = ITKR
+	url = https://github.com/neuroconductor/ITKR
+[submodule "MNITemplate"]
+	path = MNITemplate
+	url = https://github.com/neuroconductor/MNITemplate
+[submodule "MRIcloudT1volumetrics"]
+	path = MRIcloudT1volumetrics
+	url = https://github.com/neuroconductor/MRIcloudT1volumetrics
+[submodule "MriCloudR"]
+	path = MriCloudR
+	url = https://github.com/neuroconductor/MriCloudR
+[submodule "NiftiArray"]
+	path = NiftiArray
+	url = https://github.com/neuroconductor/NiftiArray
+[submodule "RAVEL"]
+	path = RAVEL
+	url = https://github.com/neuroconductor/RAVEL
+[submodule "RAVELData"]
+	path = RAVELData
+	url = https://github.com/neuroconductor/RAVELData
+[submodule "RIA"]
+	path = RIA
+	url = https://github.com/neuroconductor/RIA
+[submodule "RNifti"]
+	path = RNifti
+	url = https://github.com/neuroconductor/RNifti
+[submodule "RNiftyReg"]
+	path = RNiftyReg
+	url = https://github.com/neuroconductor/RNiftyReg
+[submodule "ROpenCVLite"]
+	path = ROpenCVLite
+	url = https://github.com/neuroconductor/ROpenCVLite
+[submodule "Rvision"]
+	path = Rvision
+	url = https://github.com/neuroconductor/Rvision
+[submodule "Rxnat"]
+	path = Rxnat
+	url = https://github.com/neuroconductor/Rxnat
+[submodule "WhiteStripe"]
+	path = WhiteStripe
+	url = https://github.com/neuroconductor/WhiteStripe
+[submodule "aal"]
+	path = aal
+	url = https://github.com/neuroconductor/aal
+[submodule "afnir"]
+	path = afnir
+	url = https://github.com/neuroconductor/afnir
+[submodule "alvin"]
+	path = alvin
+	url = https://github.com/neuroconductor/alvin
+[submodule "aws"]
+	path = aws
+	url = https://github.com/neuroconductor/aws
+[submodule "bftools"]
+	path = bftools
+	url = https://github.com/neuroconductor/bftools
+[submodule "brainKCCA"]
+	path = brainKCCA
+	url = https://github.com/neuroconductor/brainKCCA
+[submodule "brainR"]
+	path = brainR
+	url = https://github.com/neuroconductor/brainR
+[submodule "cap"]
+	path = cap
+	url = https://github.com/neuroconductor/cap
+[submodule "cfma"]
+	path = cfma
+	url = https://github.com/neuroconductor/cfma
+[submodule "cifti"]
+	path = cifti
+	url = https://github.com/neuroconductor/cifti
+[submodule "ciftiTools"]
+	path = ciftiTools
+	url = https://github.com/neuroconductor/ciftiTools
+[submodule "dcemriS4"]
+	path = dcemriS4
+	url = https://github.com/neuroconductor/dcemriS4
+[submodule "dcm2niir"]
+	path = dcm2niir
+	url = https://github.com/neuroconductor/dcm2niir
+[submodule "dcmsort"]
+	path = dcmsort
+	url = https://github.com/neuroconductor/dcmsort
+[submodule "dcmtk"]
+	path = dcmtk
+	url = https://github.com/neuroconductor/dcmtk
+[submodule "divest"]
+	path = divest
+	url = https://github.com/neuroconductor/divest
+[submodule "dti"]
+	path = dti
+	url = https://github.com/neuroconductor/dti
+[submodule "eegUtils"]
+	path = eegUtils
+	url = https://github.com/neuroconductor/eegUtils
+[submodule "fMRIscrub"]
+	path = fMRIscrub
+	url = https://github.com/neuroconductor/fMRIscrub
+[submodule "fmri"]
+	path = fmri
+	url = https://github.com/neuroconductor/fmri
+[submodule "fmriqa"]
+	path = fmriqa
+	url = https://github.com/neuroconductor/fmriqa
+[submodule "freesurfer"]
+	path = freesurfer
+	url = https://github.com/neuroconductor/freesurfer
+[submodule "freesurferformats"]
+	path = freesurferformats
+	url = https://github.com/neuroconductor/freesurferformats
+[submodule "fslr"]
+	path = fslr
+	url = https://github.com/neuroconductor/fslr
+[submodule "gganatogram"]
+	path = gganatogram
+	url = https://github.com/neuroconductor/gganatogram
+[submodule "ggneuro"]
+	path = ggneuro
+	url = https://github.com/neuroconductor/ggneuro
+[submodule "ggseg"]
+	path = ggseg
+	url = https://github.com/neuroconductor/ggseg
+[submodule "gifti"]
+	path = gifti
+	url = https://github.com/neuroconductor/gifti
+[submodule "itksnapr"]
+	path = itksnapr
+	url = https://github.com/neuroconductor/itksnapr
+[submodule "kirby21.asl"]
+	path = kirby21.asl
+	url = https://github.com/neuroconductor/kirby21.asl
+[submodule "kirby21.base"]
+	path = kirby21.base
+	url = https://github.com/neuroconductor/kirby21.base
+[submodule "kirby21.det2"]
+	path = kirby21.det2
+	url = https://github.com/neuroconductor/kirby21.det2
+[submodule "kirby21.dti"]
+	path = kirby21.dti
+	url = https://github.com/neuroconductor/kirby21.dti
+[submodule "kirby21.flair"]
+	path = kirby21.flair
+	url = https://github.com/neuroconductor/kirby21.flair
+[submodule "kirby21.fmri"]
+	path = kirby21.fmri
+	url = https://github.com/neuroconductor/kirby21.fmri
+[submodule "kirby21.mricloud"]
+	path = kirby21.mricloud
+	url = https://github.com/neuroconductor/kirby21.mricloud
+[submodule "kirby21.mt"]
+	path = kirby21.mt
+	url = https://github.com/neuroconductor/kirby21.mt
+[submodule "kirby21.smri"]
+	path = kirby21.smri
+	url = https://github.com/neuroconductor/kirby21.smri
+[submodule "kirby21.t1"]
+	path = kirby21.t1
+	url = https://github.com/neuroconductor/kirby21.t1
+[submodule "kirby21.t2"]
+	path = kirby21.t2
+	url = https://github.com/neuroconductor/kirby21.t2
+[submodule "kirby21.vaso"]
+	path = kirby21.vaso
+	url = https://github.com/neuroconductor/kirby21.vaso
+[submodule "malf.templates"]
+	path = malf.templates
+	url = https://github.com/neuroconductor/malf.templates
+[submodule "mmand"]
+	path = mmand
+	url = https://github.com/neuroconductor/mmand
+[submodule "mni"]
+	path = mni
+	url = https://github.com/neuroconductor/mni
+[submodule "msmri"]
+	path = msmri
+	url = https://github.com/neuroconductor/msmri
+[submodule "neuroCombat"]
+	path = neuroCombat
+	url = https://github.com/neuroconductor/neuroCombat
+[submodule "neuroCombatData"]
+	path = neuroCombatData
+	url = https://github.com/neuroconductor/neuroCombatData
+[submodule "neurobase"]
+	path = neurobase
+	url = https://github.com/neuroconductor/neurobase
+[submodule "neurocInstall"]
+	path = neurocInstall
+	url = https://github.com/neuroconductor/neurocInstall
+[submodule "neurocStats"]
+	path = neurocStats
+	url = https://github.com/neuroconductor/neurocStats
+[submodule "neurohcp"]
+	path = neurohcp
+	url = https://github.com/neuroconductor/neurohcp
+[submodule "nitrcbot"]
+	path = nitrcbot
+	url = https://github.com/neuroconductor/nitrcbot
+[submodule "nsrr"]
+	path = nsrr
+	url = https://github.com/neuroconductor/nsrr
+[submodule "oasis"]
+	path = oasis
+	url = https://github.com/neuroconductor/oasis
+[submodule "oro.asl"]
+	path = oro.asl
+	url = https://github.com/neuroconductor/oro.asl
+[submodule "oro.dicom"]
+	path = oro.dicom
+	url = https://github.com/neuroconductor/oro.dicom
+[submodule "oro.nifti"]
+	path = oro.nifti
+	url = https://github.com/neuroconductor/oro.nifti
+[submodule "oro.pet"]
+	path = oro.pet
+	url = https://github.com/neuroconductor/oro.pet
+[submodule "pain21"]
+	path = pain21
+	url = https://github.com/neuroconductor/pain21
+[submodule "papayaWidget"]
+	path = papayaWidget
+	url = https://github.com/neuroconductor/papayaWidget
+[submodule "papayar"]
+	path = papayar
+	url = https://github.com/neuroconductor/papayar
+[submodule "pbj"]
+	path = pbj
+	url = https://github.com/neuroconductor/pbj
+[submodule "penn115"]
+	path = penn115
+	url = https://github.com/neuroconductor/penn115
+[submodule "qMRI"]
+	path = qMRI
+	url = https://github.com/neuroconductor/qMRI
+[submodule "radtools"]
+	path = radtools
+	url = https://github.com/neuroconductor/radtools
+[submodule "rcamino"]
+	path = rcamino
+	url = https://github.com/neuroconductor/rcamino
+[submodule "rtapas"]
+	path = rtapas
+	url = https://github.com/neuroconductor/rtapas
+[submodule "spant"]
+	path = spant
+	url = https://github.com/neuroconductor/spant
+[submodule "spm12r"]
+	path = spm12r
+	url = https://github.com/neuroconductor/spm12r
+[submodule "sri24"]
+	path = sri24
+	url = https://github.com/neuroconductor/sri24
+[submodule "stapler"]
+	path = stapler
+	url = https://github.com/neuroconductor/stapler
+[submodule "sublime"]
+	path = sublime
+	url = https://github.com/neuroconductor/sublime
+[submodule "voxel"]
+	path = voxel
+	url = https://github.com/neuroconductor/voxel
+[submodule "waveslim"]
+	path = waveslim
+	url = https://github.com/neuroconductor/waveslim
